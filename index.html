@@ -15,37 +15,61 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%239B2226'/%3E%3Cpath d='M16 26s-9-5.6-9-11.2A4.9 4.9 0 0 1 16 11a4.9 4.9 0 0 1 9 3.8C25 20.4 16 26 16 26z' fill='%23FBF7F0'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "Physician",
+  "@id": "https://www.robertomayercardiologista.com.br/#medico",
   "name": "Dr. Roberto Estrazulas Mayer",
   "alternateName": "Roberto Estrazulas Mayer Cardiologista",
   "url": "https://www.robertomayercardiologista.com.br/",
+  "image": "https://www.robertomayercardiologista.com.br/img/dr-roberto.jpg",
   "telephone": "+55-51-3346-4766",
-  "medicalSpecialty": "Cardiovascular",
+  "medicalSpecialty": ["https://schema.org/Cardiovascular", "PreventiveMedicine"],
+  "description": "Cardiologista em Porto Alegre com 30 anos de experiencia. Prevencao cardiovascular, hipertensao, colesterol, diabetes e obesidade. Consulta com eletrocardiograma, MAPA e Holter no proprio consultorio.",
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "Rua Mariante, 284, sala 606 — Rio Branco",
+    "streetAddress": "Rua Mariante, 284, sala 606 - Rio Branco",
     "addressLocality": "Porto Alegre",
     "addressRegion": "RS",
     "postalCode": "90430-180",
     "addressCountry": "BR"
   },
-  "areaServed": "Porto Alegre e região metropolitana",
-  "knowsAbout": ["Cardiologia", "Hipertensão arterial", "Diabetes", "Colesterol", "Prevenção cardiovascular"],
+  "hasMap": "https://www.google.com/maps/place/?q=place_id:ChIJDQNDXbR5GZUR9fI2eWXTUPc",
+  "geo": { "@type": "GeoCoordinates", "latitude": -30.0299216, "longitude": -51.2041359 },
+  "areaServed": [
+    { "@type": "City", "name": "Porto Alegre" },
+    { "@type": "City", "name": "Canoas" },
+    { "@type": "City", "name": "Novo Hamburgo" },
+    { "@type": "City", "name": "Sao Leopoldo" },
+    { "@type": "City", "name": "Gravatai" }
+  ],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Wednesday"], "opens": "09:00", "closes": "17:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Thursday","Friday"], "opens": "09:00", "closes": "18:00" }
+  ],
+  "availableService": [
+    { "@type": "MedicalTest", "name": "Eletrocardiograma (ECG)" },
+    { "@type": "MedicalTest", "name": "Holter 24 horas" },
+    { "@type": "MedicalTest", "name": "MAPA - Monitorizacao Ambulatorial da Pressao Arterial" },
+    { "@type": "MedicalProcedure", "name": "Avaliacao cardiologica pre-operatoria" }
+  ],
+  "knowsAbout": ["Cardiologia","Hipertensao arterial","Dislipidemia","Diabetes","Obesidade","Prevencao cardiovascular","Insuficiencia cardiaca"],
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "5",
     "bestRating": "5",
-    "ratingCount": "380"
+    "reviewCount": "425",
+    "url": "https://www.doctoralia.com.br/roberto-estrazulas-mayer/cardiologista-medico-clinico-geral/porto-alegre"
   },
   "sameAs": [
     "https://www.instagram.com/robertomayercardiologista/",
     "https://www.facebook.com/1323414947526360",
     "https://www.linkedin.com/in/mayer-roberto-880b797b",
-    "https://www.doctoralia.com.br/roberto-estrazulas-mayer/cardiologista-medico-clinico-geral/porto-alegre"
+    "https://www.doctoralia.com.br/roberto-estrazulas-mayer/cardiologista-medico-clinico-geral/porto-alegre",
+    "https://www.google.com/maps/place/?q=place_id:ChIJDQNDXbR5GZUR9fI2eWXTUPc"
   ]
 }
 </script>
@@ -57,6 +81,7 @@
     <span class="brand-mark">Dr. Roberto Mayer · Cardiologista</span>
     <nav>
       <a href="#sobre">Sobre</a>
+      <a href="#consulta">A consulta</a>
       <a href="#consultorio">Consultório</a>
       <a href="#depoimentos">Avaliações</a>
       <a href="#publicacoes">Publicações</a>
@@ -82,7 +107,7 @@
         <li>CRM 16583-RS</li>
         <li>RQE 11085 · 7300</li>
         <li>30 anos de experiência</li>
-        <li>380 avaliações · 5 estrelas na Doctoralia</li>
+        <li>425 avaliações · 5 estrelas na Doctoralia</li>
       </ul>
     </div>
     <div class="hero-card">
@@ -116,10 +141,31 @@
   </div>
 </section>
 
+<section id="consulta" class="section">
+  <div class="wrap">
+    <h2>Como é a consulta</h2>
+    <p class="section-lead">A avaliação é feita para sair com resposta, não com uma lista de exames para fazer depois.</p>
+    <div class="cons-grid">
+      <div class="cons-card">
+        <h3>Exame no mesmo dia</h3>
+        <p><strong>Eletrocardiograma</strong> é feito no consultório, durante a consulta. Quando indicados, <strong>MAPA</strong> (pressão de 24 h) e <strong>Holter</strong> (ritmo de 24 h) também são instalados aqui — o resultado chega ao Dr. Roberto, não a um laboratório distante.</p>
+      </div>
+      <div class="cons-card">
+        <h3>Avaliação completa</h3>
+        <p>História clínica detalhada, exame físico, revisão dos exames que você já tem e cálculo do seu risco cardiovascular real — não só o colesterol isolado.</p>
+      </div>
+      <div class="cons-card">
+        <h3>Plano explicado</h3>
+        <p>Você sai sabendo o que tem, o que precisa mudar e por quê — com as metas escritas e o que fazer se algo sair do esperado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="depoimentos" class="section section-alt">
   <div class="wrap">
     <h2>O que dizem os pacientes</h2>
-    <p class="section-lead"><strong>380 avaliações · 5 estrelas</strong> na Doctoralia — o que os pacientes mais mencionam: atencioso durante a consulta, explicações detalhadas, eficácia do tratamento.</p>
+    <p class="section-lead"><strong>425 avaliações · 5 estrelas</strong> na Doctoralia — o que os pacientes mais mencionam: atencioso durante a consulta, explicações detalhadas, eficácia do tratamento.</p>
     <div class="depo-grid">
 
       <figure class="depo">
@@ -141,7 +187,8 @@
       </figure>
 
     </div>
-    <p class="depo-more">Todas as <a href="https://www.doctoralia.com.br/roberto-estrazulas-mayer/cardiologista-medico-clinico-geral/porto-alegre" rel="noopener">380 avaliações na Doctoralia</a> — verificações de consulta confirmada pela plataforma.</p>
+    <p class="depo-more">Todas as <a href="https://www.doctoralia.com.br/roberto-estrazulas-mayer/cardiologista-medico-clinico-geral/porto-alegre" rel="noopener">425 avaliações na Doctoralia</a> — verificações de consulta confirmada pela plataforma.</p>
+    <p class="depo-more"><a class="pub-link" href="https://www.google.com/maps/place/?q=place_id:ChIJDQNDXbR5GZUR9fI2eWXTUPc" rel="noopener">Avaliações no Google →</a></p>
   </div>
 </section>
 
@@ -151,17 +198,19 @@
     <div class="cons-grid">
       <div class="cons-card">
         <h3>Endereço</h3>
-        <p>Rua Mariante, 284 — sala 606<br>Bairro Rio Branco<br>Porto Alegre — RS</p>
+        <p>Rua Mariante, 284 — sala 606<br>Bairro Rio Branco<br>Porto Alegre — RS · 90430-180</p>
         <p class="cons-tel"><a href="tel:+555133464766">(51) 3346-4766</a></p>
+        <p class="muted">Seg e qua: 9h às 17h30 · Ter, qui e sex: 9h às 18h</p>
+        <p><a class="pub-link" href="https://www.google.com/maps/place/?q=place_id:ChIJDQNDXbR5GZUR9fI2eWXTUPc" rel="noopener">Ver no Google Maps e avaliar →</a></p>
       </div>
       <div class="cons-card">
-        <h3>Convênios</h3>
+        <h3>Atendimento</h3>
         <ul class="convenios">
-          <li>Unimed</li>
-          <li>Saúde PAS</li>
           <li>Particular</li>
+          <li>Unimed</li>
         </ul>
-        <p class="muted">Confirme a cobertura do seu plano no agendamento.</p>
+        <p class="muted">No consultório, o atendimento é particular ou Unimed. Os demais convênios são atendidos no <strong>Hospital Moinhos de Vento</strong>, nas manhãs de segunda e quarta-feira.</p>
+        <p class="muted">Teleconsulta disponível — pergunte no agendamento.</p>
       </div>
       <div class="cons-card cons-cta">
         <h3>Agendamento</h3>
@@ -178,6 +227,41 @@
     <h2>Publicações</h2>
     <p class="section-lead">O que publico no Instagram, aqui em formato de artigo — para quem prefere ler a rolar. Fontes citadas em todo material.</p>
     <div class="pub-list">
+      <article class="pub">
+        <p class="pub-date">28 de novembro de 2026 · Carrossel</p>
+        <h3>A caneta pode me deixar cego?</h3>
+        <p>NAION — a neuropatia óptica que assusta quem usa GLP-1. O que os estudos mostram: o risco absoluto é baixo, o sinal aparece em quem já tem outros fatores, e a decisão não é parar por conta própria. O que observar e quando procurar avaliação com urgência.</p>
+        <a class="pub-link" href="https://www.instagram.com/p/DgSh3TKIdMX/" rel="noopener">Ler no Instagram →</a>
+      </article>
+
+      <article class="pub">
+        <p class="pub-date">24 de novembro de 2026 · Carrossel</p>
+        <h3>Meu pai toma oito remédios</h3>
+        <p>Polifarmácia no idoso: quando cada remédio foi prescrito por um médico diferente e ninguém olhou o conjunto. O que é a revisão da medicação, quais as combinações que mais causam queda e confusão, e o checklist que o filho pode levar na consulta.</p>
+        <a class="pub-link" href="https://www.instagram.com/p/DgIOwlflAlW/" rel="noopener">Ler no Instagram →</a>
+      </article>
+
+      <article class="pub">
+        <p class="pub-date">19 de novembro de 2026 · Carrossel</p>
+        <h3>Meu pai de 75 anos pode parar a estatina?</h3>
+        <p>O estudo STREAM (NEJM, novembro de 2026) avaliou exatamente isso — e a resposta não é a que a família espera. O que muda na conversa com o idoso que toma estatina há 15 anos sem nunca ter tido infarto.</p>
+        <a class="pub-link" href="https://www.instagram.com/p/Df7W0OTFOdU/" rel="noopener">Ler no Instagram →</a>
+      </article>
+
+      <article class="pub">
+        <p class="pub-date">17 de novembro de 2026 · Carrossel</p>
+        <h3>GLP-1 e o ronco que para de respirar</h3>
+        <p>Apneia do sono e obesidade caminham juntas. O que os GLP-1 fazem — e não fazem — pela apneia, e por que o ronco do seu marido merece uma consulta, não uma piada.</p>
+        <a class="pub-link" href="https://www.instagram.com/p/Df2NPa8lMpu/" rel="noopener">Ler no Instagram →</a>
+      </article>
+
+      <article class="pub">
+        <p class="pub-date">10 de novembro de 2026 · Carrossel</p>
+        <h3>Os 4 estágios da vida da mulher</h3>
+        <p>O risco cardiovascular da mulher não é o mesmo aos 30, aos 50 e aos 70 — e a menopausa é um ponto de virada que muita consulta ainda trata como assunto ginecológico.</p>
+        <a class="pub-link" href="https://www.instagram.com/p/DfkLn_-kQIU/" rel="noopener">Ler no Instagram →</a>
+      </article>
+
 
 
       <article class="pub">
