@@ -1,4 +1,21 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.robertomayercardiologista.com.br/sitemap.xml
+# Crawlers de IA explicitamente permitidos (GPTBot, ClaudeBot, PerplexityBot,
+# Google-Extended, OAI-SearchBot). Nada é bloqueado: o objetivo é ser lido.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://robertomayercardiologista.com.br/sitemap.xml
